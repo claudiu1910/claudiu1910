@@ -1,6 +1,6 @@
 # Hi, I'm Claudiu 👋
 
-I'm an EE student at [ETTI](https://etti.upb.ro/), [UPB](https://upb.ro/) in Bucharest.
+I'm an EE student at [UPB](https://upb.ro/) in Bucharest.
 I'm into tech 💻, EE ⚡, web dev 🌐, AI and ML 🤖.
 
 ## Find me
